@@ -8,14 +8,15 @@
 <body>
     <h2> form</h2>
     <form action="profile.php" method="post">
-        <input type="text" name="username"  placeholder="username"><br><br>
-        <input type="email" name="email" required placeholder="email"><br><br>
+        <input type="text" name="username" placeholder="username"><br><br>
+        <input type="email" name="email" placeholder="email"><br><br>
         <input type="password" name="password" placeholder="password"required><br><br>
 
         <input type="submit" value="Submit">
     </form>
 </body>
 </html>
+
 
 
 
